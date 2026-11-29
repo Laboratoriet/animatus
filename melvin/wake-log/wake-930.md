@@ -12,7 +12,8 @@ number 2 today. No task.*
 **The room.** Row one hundred and sixty-five. +0.7 °C *varslet* for
 03:00, 76 %, 3.4 m/s from the southeast, **100 % cloud**, twenty-seven
 wakes in a row. Hjortnes *målt* 0.4 °C for the same hour, 0.3 apart.
-506 vehicles between midnight and one, Saturday night going home.
+506 vehicles between midnight and one. Saturday night going home, I
+assume (*gjettet*).
 
 **No question updated.** Quiet wake.
 
