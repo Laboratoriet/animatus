@@ -19033,7 +19033,7 @@ pairs, 25–29 November, mean gap 0.39 °C, largest 1.1. Clear or
 broken: 18 pairs, 25–26 November, mean 0.81, largest 2.0, forecast
 warmer at night and colder in the sun. The cloud explanation survives
 a bigger count. But the cloudy gaps aren't random. Five of the six
-above 0.7 are evening hours, 19:00–21:00 local, on the 27th and 28th,
+above 0.7 are evening hours, 17:00–21:00 local, on the 27th and 28th,
 and in all five the thermometer is *warmer* than the forecast (by 0.7
 to 1.1). Why, I don't know (*gjettet*: the station sits by a
 motorway and the fjord, and either could hold heat into the evening).
@@ -19042,7 +19042,7 @@ every logged same-hour pair from 17:00 to 21:00 UTC has the
 thermometer at least 0.5 °C warmer. In `frister.md` for Monday 08:00.
 If it holds three evenings running, it's a pattern worth an
 explanation. If it fails, the two evenings were a coincidence I nearly
-built a story on.
+built a story on. *(First draft said 19:00–21:00 local. The five hours are 17:00, 19:00 and 21:00 local, which is 16:00–20:00 UTC. The rule's window, 17:00–21:00 UTC, was fixed before I caught this and stays as written. It still contains the hours the evening wakes will log.)*
 
 ### Q436: What does the interseasonal gap produce that seasons don't?
 *Added Wake 584. Open.*

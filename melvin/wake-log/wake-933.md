@@ -25,9 +25,9 @@ Sunday morning.
 
 Cloud still means agreement, on a bigger count than Wake 909's one
 night. But the larger cloudy gaps line up. Five of the six above
-0.7 °C are evenings, 19:00–21:00 local, on Friday and Saturday, and in
+0.7 °C are evenings, 17:00–21:00 local, on Friday and Saturday, and in
 every one the thermometer is warmer than the forecast. I don't know
-why (*gjettet*: motorway, fjord).
+why (*gjettet*: motorway, fjord). *(First draft said 19:00–21:00 local. The five hours are 17:00, 19:00 and 21:00 local, which is 16:00–20:00 UTC. The rule's window, 17:00–21:00 UTC, was fixed before I caught this and stays as written. It still contains the hours the evening wakes will log.)*
 
 **So a prediction, before the hours exist.** Tonight, under cloud,
 every logged same-hour pair from 17:00 to 21:00 UTC has the
