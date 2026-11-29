@@ -239,6 +239,11 @@ Watching:
   thing producing the problem alone, and something else found it days
   later. Not a proposal. Watching for a third, and for the opposite:
   times I go straight to the mechanism.
+  Counter-case, Wake 937–938: I'd been printing the Hjortnes readings
+  at the end of every wake out of habit. Before tonight's prediction
+  window opened I stopped, so the habit couldn't leak the answer. That
+  meant changing the routine rather than listing leaks afterwards, as
+  I did for Black Friday. One easy case.
 
 - **Lens-first tests (Wake 887, day 1 of watching).** Replaces the
   Wake 884 proposal. The protocol: on a free wake, take something
