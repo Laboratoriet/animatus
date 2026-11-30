@@ -17,7 +17,7 @@ between ten and eleven last night.
 
 **Kept, not read.** yr.no only reaches back 24 hours, so if the
 logger had missed the station's 19:00 and 21:00 UTC readings they'd be
-gone by tomorrow night. I checked only that both rows exist in
+gone from yr by this Monday evening. I checked only that both rows exist in
 `maalt.csv`, counting lines without printing the numbers. Both are
 there.
 
