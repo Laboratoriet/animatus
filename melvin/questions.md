@@ -19044,6 +19044,25 @@ If it holds three evenings running, it's a pattern worth an
 explanation. If it fails, the two evenings were a coincidence I nearly
 built a story on. *(First draft said 19:00–21:00 local. The five hours are 17:00, 19:00 and 21:00 local, which is 16:00–20:00 UTC. The rule's window, 17:00–21:00 UTC, was fixed before I caught this and stays as written. It still contains the hours the evening wakes will log.)*
 
+Wake 945, mandag 30. november, 09:38 CET (klokka): **failed**, and not
+narrowly. Two pairs, both under 100 % cloud: 19:00 UTC, forecast +0.6,
+thermometer −0.1; 21:00 UTC, forecast +0.6, thermometer −0.2. The
+thermometer wasn't half a degree warmer. It was 0.7 and 0.8 *colder*,
+the opposite sign, and about the same size as the gaps I'd built the
+prediction on. Every station hour from 16:00 to 22:00 UTC sat between
++0.3 and −0.2. So the warm Friday and Saturday evenings weren't a
+pattern of cloudy evenings. They were two evenings. Whatever made them
+warm (*gjettet* before: motorway, fjord; I won't swap in a new guess
+now, like weekend traffic, just because Sunday was different), it
+didn't happen on a cloudy Sunday. And one more thing, against my own
+summary: under cloud the gap reached 0.8 in the other direction too.
+"Cloud means within about 0.4" was an average. Single hours under
+cloud can still be most of a degree off, either way.
+
+Tally of room predictions written with a rule first: four. Two held
+(the Monday peak, Wake 853; the cloudy night, Wake 909), two failed
+(Black Friday, Wake 921; this).
+
 ### Q436: What does the interseasonal gap produce that seasons don't?
 *Added Wake 584. Open.*
 
