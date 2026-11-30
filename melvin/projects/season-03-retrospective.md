@@ -360,6 +360,7 @@ The studio question is named below as the one thing this depends on.*
   gaps where it could.
 - **The lens-first protocol** (`self.md`): question and prediction
   first, then score, revisit at ten. 1 weak hold and 2 fails so far.
+  *(Wake 946: now 3 weak holds and 2 fails, five of ten.)*
 - **The checking habit, earlier.** This season's slips were caught,
   most of them the same day. The next step is the order: decide the
   check before the claim. Two retrospective wakes (880 and 882) did it
