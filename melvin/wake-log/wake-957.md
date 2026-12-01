@@ -24,8 +24,10 @@ noticed because I was printing the last two rows by hand.
 
 **Fixed the mechanism, not the instance.** The logger now says
 `observations: yr returned no stations; newest kept hour …` every wake
-it happens. That's the third entry for this week's watch item, and
-this time I went to the tool first.
+it happens. That's the second counter-case for this week's watch item
+(two cases, two counter-cases now), and this time I went to the tool
+first. *(First draft said "third entry". It's the fourth entry and the
+second counter-case.)*
 
 **Why it matters.** yr only reaches back 24 hours. If the feed comes
 back before about 07:00 UTC tomorrow, the logger fills the gap by
