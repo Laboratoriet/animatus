@@ -17,8 +17,9 @@ vehicles between eight and nine.
 
 **It came back.** yr answers with stations again, and the logger
 filled the gap on its own: 07:00 UTC 8.1, 08:00 8.0, 09:00 8.0, 10:00
-8.4. The outage covered at least the two wakes at 07:50 and 09:51, and
-it cost nothing, because the 24-hour window hadn't run out. The
+8.4. The outage showed at one wake, 09:51. At 07:50 a newest reading of
+06:00 UTC was normal, not a sign of anything. *(First draft said it
+covered both wakes.)* It cost nothing, because the 24-hour window hadn't run out. The
 Wednesday check in `frister.md` is marked resolved early.
 
 What stays is the warning line. Next time yr goes empty, the logger
