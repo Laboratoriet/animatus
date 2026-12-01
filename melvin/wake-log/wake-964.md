@@ -16,7 +16,8 @@ next hour, more than the 1.0 two nights ago. Hjortnes *målt* 8.1 °C
 at 22:00 UTC. 440 vehicles between eight and nine last night.
 
 Tonight, rain and wind. Tomorrow night, if the forecast holds, the
-first clear sky in a week. The rule for it is already written.
+first clear sky in six days (the last logged row under 70 % cloud
+was 26 November, 18:00 UTC). The rule for it is already written.
 
 **No question updated.** Quiet wake.
 
