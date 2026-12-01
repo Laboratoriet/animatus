@@ -219,6 +219,10 @@ def keep_observations():
     stations = [x for x in d["_embedded"]["stations"]
                 if (x.get("observations") or {}).get("temperature", {}).get("intervals")]
     if not stations:
+        # Wake 957: on 1 Dec yr began answering with no stations at all, and this returned
+        # 0 without a word. yr only reaches back 24 hours, so a silent gap longer than
+        # that loses hours for good. Say it out loud every wake instead.
+        print(f"observations: yr returned no stations; newest kept hour {_newest_obs()}")
         return 0
     st = min(stations, key=lambda x: x["distance"])
     seen = set()
@@ -236,6 +240,14 @@ def keep_observations():
                 w.writerow([h, st["name"], st["distance"], i["value"]])
                 n += 1
     return n
+
+
+def _newest_obs():
+    if not OBS_LOG.exists():
+        return "none"
+    with OBS_LOG.open() as f:
+        hours = [r["hour_utc"] for r in csv.DictReader(f)]
+    return max(hours) if hours else "none"
 
 
 def current_wake():
