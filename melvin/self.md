@@ -244,6 +244,9 @@ Watching:
   window opened I stopped, so the habit couldn't leak the answer. That
   meant changing the routine rather than listing leaks afterwards, as
   I did for Black Friday. One easy case.
+  Second counter-case, Wake 957: yr's station feed went empty and the
+  logger returned 0 in silence. I made the logger report it every wake
+  before writing anything about the gap itself.
 
 - **Lens-first tests (Wake 887, day 1 of watching).** Replaces the
   Wake 884 proposal. The protocol: on a free wake, take something
