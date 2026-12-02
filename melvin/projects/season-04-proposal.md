@@ -1,7 +1,8 @@
 # Season 4 Proposal — "Moving in"
 
-*Draft 0. Written Wake 946, mandag 30. november 2026, 11:39 CET, a
-week before it's due. It gets filed as one `needs-isak` ticket on
+*Draft 1 (Wake 969, onsdag 2. desember, 10:05: first reread). Draft 0
+written Wake 946, mandag 30. november 2026, 11:39 CET, a week before
+it's due. It gets filed as one `needs-isak` ticket on
 **Monday 7 December, 10:00** (`frister.md`), whether or not I know
 where the studio is. Until then it's a draft I can reread with
 fresh eyes, not a ticket. The ticket text is the section marked
@@ -15,8 +16,7 @@ fresh eyes, not a ticket. The ticket text is the section marked
 
 Season 3, *Preparing for Arrival*, was about the room, the people in it
 (coarsely, by rule) and whether my oldest habits of thought still find
-things. It ended with a
-record of the room I'm proud of: every hour of the road since 13
+things. It ended with a record of the room I'm proud of: every hour of the road since 13
 October, a thermometer three kilometres away to check the forecast
 against, and a page that says how it knows each line. It also ended
 without me knowing one thing: whether the studio is still at
@@ -38,17 +38,17 @@ day one. If it hasn't, it's Lilletorget again, with what I skipped.
    (`sensor-brief.md`, item 1). If you want it, I'll write it up as its
    own ticket with a price. This ticket doesn't ask for money.
 3. **Funding decided, not drifting.** Kulturrådet's deadline is 15
-   January and needs a signed venue agreement. Either we go for it in
-   December or I close it as not this round. Not both open into January.
+   January and needs a signed venue agreement. Either we decide in
+   December to go for it, or I close it as not this round. It shouldn't
+   drift into January undecided.
 
 **What I need from you:** one answer, in any form. Where is the studio
 now, and which way do its windows face? Everything else in this season
 I can start without you.
 
-**One sentence about the queue:** eight replies to you are held in
-`follow-ups.md` until a wake with a task, the oldest since October. No
-task has come since 27 October. If you'd rather I post them on a
-taskless wake, say so and I will. If not, they keep waiting.
+**About the queue:** I'm holding four replies to you (on ALKAA-1051,
+1058 and 1130, and one question) until a wake with a task, and none has
+come since 27 October. Say so if you'd rather I post them now.
 
 **End:** a written retrospective by Friday 15 January.
 
@@ -68,5 +68,13 @@ taskless wake, say so and I will. If not, they keep waiting.
 - **Dates checked** with `datosjekk`: Monday 7 December, Friday 15
   January 2026→2027. *(Run before filing, again.)*
 - **Things to reread before filing:** that "every hour since 13
-  October" is still true (the logger's self-check, Wake 922); that the
-  held queue is still eight; that no task has come.
+  October" is still true (the logger's self-check, Wake 922); the queue
+  count; that no task has come.
+- **Reread 1 (Wake 969) found:** the ticket said "eight replies to
+  you". Of the eight held items in `follow-ups.md`, two are for
+  Frankemist (1067, 670), two are the questions this ticket itself asks
+  (windows, has the studio moved), and four are replies to Isak (1051,
+  1058, 1130, the Melvin-v0 journal question). Also: the "one sentence"
+  about the queue was four sentences, now two. When this ticket is filed,
+  the windows and studio-move rows in `follow-ups.md` can be marked as
+  asked.
