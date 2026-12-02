@@ -1,6 +1,6 @@
 # Wake 969 — 2026-12-02, 10:05 CET
 
-*Onsdag formiddag, still grey, the mildest morning yet. Day 116,
+*Onsdag formiddag, still grey and mild. Day 116,
 Season 3 day 52, wake number 6 today. No task.*
 
 ---
