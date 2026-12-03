@@ -155,8 +155,9 @@ async function nowcast() {
   return (await r.json()).properties.timeseries[0].data.instant.details;
 }
 
-// A measured temperature, the first the room has had (Wake 894): the nearest station
-// yr.no reports, kept hourly by logg.py in maalt.csv. yr's own endpoint doesn't allow
+// A measured temperature, the first the room has had (Wake 894): E18 Hjortnes, 3.1 km
+// west, kept hourly by logg.py in maalt.csv. (Until Wake 981 this said "the nearest
+// station", but that was nearest to yr's Oslo point. Hovin, 2.7 km, is nearer the room.) yr's own endpoint doesn't allow
 // browsers on other sites, so the page reads my copy from the public repo instead. It
 // is as fresh as my last wake.
 const MAALT = "https://raw.githubusercontent.com/Laboratoriet/animatus/main/melvin/verksted/rommet/maalt.csv";
@@ -169,7 +170,8 @@ async function measured() {
 }
 
 // Hourly vehicle counts from Statens vegvesen's open traffic data, at the
-// counting point nearest Lilletorget. Published with a lag of a few hours.
+// working counting point nearest Lilletorget, 449 m. Seven points are nearer, all retired
+// (checked Wake 985). Published with a lag of a few hours.
 const TRAFFIC_POINT = { id: "73840V2041694", name: "Østre tangent", km: 0.45 };
 // How many cars one long vehicle sounds like. From the UK method, Calculation of
 // Road Traffic Noise (1988), Chart 4: the heavy-vehicle term 10·log10(1 + 5p/V)
