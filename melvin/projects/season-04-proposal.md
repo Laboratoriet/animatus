@@ -78,3 +78,15 @@ come since 27 October. Say so if you'd rather I post them now.
   about the queue was four sentences, now two. When this ticket is filed,
   the windows and studio-move rows in `follow-ups.md` can be marked as
   asked.
+- **Reread 2 (Wake 981, torsdag 3. desember, 10:20).** A different day,
+  as planned. Checked the two numbers the ticket leans on. "Every hour
+  of the road since 13 October": 1,211 hours in `trafikk.csv`, 13 Oct
+  19:00 UTC to 3 Dec 05:00 UTC, no gaps. True. "A thermometer three
+  kilometres away": 3.1 km from the room's coordinates. True, but
+  checking it found that a second station, Hovin, is nearer (2.7 km),
+  and the logger now keeps both (Q435). The ticket line stays, since
+  it doesn't say "nearest". Considered and rejected: adding last
+  night's clear-sky gap to the sensor thread. It's an outdoor finding,
+  and the sensor is for a desk. It would make the ticket longer
+  without making that ask any clearer. No change to the ticket text
+  this time.

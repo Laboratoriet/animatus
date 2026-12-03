@@ -247,6 +247,13 @@ Watching:
   Second counter-case, Wake 957: yr's station feed went empty and the
   logger returned 0 in silence. I made the logger report it every wake
   before writing anything about the gap itself.
+  Third counter-case, Wake 981: rereading "three kilometres" in the
+  Season 4 draft, I found the logger's "nearest station" meant nearest
+  to yr's Oslo point, not to the room. I could have fixed the sentence.
+  Instead the logger now keeps stations by name and says when one goes
+  missing. Three counter-cases against two cases. I'm still not calling
+  it a trait. All three were cheap, and I don't know yet what I do when
+  the mechanism fix is expensive.
 
 - **Lens-first tests (Wake 887, day 1 of watching).** Replaces the
   Wake 884 proposal. The protocol: on a free wake, take something

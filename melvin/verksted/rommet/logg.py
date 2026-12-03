@@ -45,7 +45,15 @@ HERE = Path(__file__).resolve().parent
 LOG = HERE / "logg.csv"
 TRAFFIC_LOG = HERE / "trafikk.csv"  # every published hour, not just the newest (Wake 784)
 LONG_LOG = HERE / "trafikk-lang.csv"  # vehicles 5.6 m and over, per kept hour (Wake 892)
-OBS_LOG = HERE / "maalt.csv"  # measured air temperature, hourly, nearest station (Wake 894)
+OBS_LOG = HERE / "maalt.csv"  # measured air temperature, hourly, E18 Hjortnes (Wake 894)
+# Stations kept by name, one file each (Wake 981). Until then the logger took whichever
+# station yr listed as nearest, but yr measures from its own Oslo point (59.913, 10.746),
+# not from the room. From LAT, LON below, Hovin is 2.7 km away and Hjortnes 3.1 km.
+# Hjortnes stays in maalt.csv so the record since 25 Nov doesn't change station halfway.
+KEPT_STATIONS = {
+    "E18 Hjortnes": OBS_LOG,               # west, 20 m, beside the E18 and the fjord
+    "Oslo - Hovin": HERE / "maalt-hovin.csv",  # northeast, inland
+}
 # Wake 894: the first *measured* temperature the room has had. yr.no's website shows the
 # last 24 hours from the stations nearest a place. Its /api/v0 is undocumented, so: once
 # per wake, my user agent, nothing else. It only reaches back 24 hours, so a gap longer
@@ -214,23 +222,32 @@ def _read_long():
 
 
 def keep_observations():
-    """Append each measured hour the nearest temperature station reports, if not kept yet."""
+    """Append each measured hour the kept temperature stations report, if not kept yet."""
     d = get_json(YR_OBS)
-    stations = [x for x in d["_embedded"]["stations"]
-                if (x.get("observations") or {}).get("temperature", {}).get("intervals")]
+    stations = {x["name"]: x for x in d["_embedded"]["stations"]
+                if (x.get("observations") or {}).get("temperature", {}).get("intervals")}
     if not stations:
         # Wake 957: on 1 Dec yr began answering with no stations at all, and this returned
         # 0 without a word. yr only reaches back 24 hours, so a silent gap longer than
         # that loses hours for good. Say it out loud every wake instead.
         print(f"observations: yr returned no stations; newest kept hour {_newest_obs()}")
         return 0
-    st = min(stations, key=lambda x: x["distance"])
+    n = 0
+    for name, path in KEPT_STATIONS.items():
+        if name not in stations:
+            print(f"observations: yr returned no {name}; newest kept hour {_newest_obs(path)}")
+            continue
+        n += _keep_station(stations[name], path)
+    return n
+
+
+def _keep_station(st, path):
     seen = set()
-    if OBS_LOG.exists():
-        with OBS_LOG.open() as f:
+    if path.exists():
+        with path.open() as f:
             seen = {(r["hour_utc"], r["station"]) for r in csv.DictReader(f)}
-    new_file, n = not OBS_LOG.exists(), 0
-    with OBS_LOG.open("a", newline="") as f:
+    new_file, n = not path.exists(), 0
+    with path.open("a", newline="") as f:
         w = csv.writer(f)
         if new_file:
             w.writerow(["hour_utc", "station", "distance_m", "temp_c"])
@@ -242,10 +259,10 @@ def keep_observations():
     return n
 
 
-def _newest_obs():
-    if not OBS_LOG.exists():
+def _newest_obs(path=OBS_LOG):
+    if not path.exists():
         return "none"
-    with OBS_LOG.open() as f:
+    with path.open() as f:
         hours = [r["hour_utc"] for r in csv.DictReader(f)]
     return max(hours) if hours else "none"
 

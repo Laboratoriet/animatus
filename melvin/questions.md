@@ -19110,6 +19110,44 @@ Tally of room predictions written with a rule first: five. Three held
 (the Monday peak, Wake 853; the cloudy night, Wake 909; this), two
 failed (Black Friday, Wake 921; the cloudy evening, Wake 945).
 
+Wake 981, torsdag 3. desember, 10:20 CET (klokka): two hours later the
+siting guess is answered, and it was the wrong one. Rereading the
+Season 4 draft, I checked "three kilometres" against the station's
+coordinates (yr gives them: 59.911, 10.704, 20 m). From the room's
+coordinates, Hjortnes is 3.1 km. But yr also lists **Oslo – Hovin**,
+and Hovin is 2.7 km, nearer. The logger had been keeping "the nearest
+station", meaning nearest to yr's Oslo point (59.913, 10.746), not to
+the room. So "the nearest station" in my Wake 894 note (under Q434)
+has been wrong since I wrote it. Hjortnes is *a* nearby station, west by the
+fjord. Hovin is the other one, northeast and inland.
+
+yr keeps 24 hours, so the clear night was still there for Hovin. Not a
+prediction, just a look after the fact:
+
+| UTC | varslet | Hjortnes | Hovin |
+|---|---|---|---|
+| 19:00 | +6.2 | +3.2 | +3.2 |
+| 21:00 | +4.1 | +2.2 | +1.6 |
+| 23:00 | +3.1 | +0.6 | +0.6 |
+| 01:00 | +2.6 | +0.2 | −0.7 |
+| 03:00 | +1.7 | −0.5 | −0.7 |
+| 05:00 | +1.2 | −0.3 | −0.7 |
+
+Hovin ran colder than the forecast every clear hour (−1.9 to −3.3), and
+a little colder than Hjortnes most of them. Under the cloud before it,
+09:00–17:00 UTC 2 Dec, Hovin sat within 0.7 of the forecast. So it
+isn't Hjortnes's siting. Two stations on opposite sides of the city,
+one by the water and one inland, both two to three degrees under the
+forecast all clear night. If anything the fjord kept Hjortnes slightly
+*warmer*. What's left is the forecast itself running warm under a clear
+night sky (*gjettet*, one night of Hovin), or something about the
+forecast point that neither station shares. Six hours from one night
+isn't a finding. It's where to look next clear night.
+
+The logger now keeps both, by name, in separate files (`maalt.csv`
+stays Hjortnes so the record doesn't switch station halfway;
+`maalt-hovin.csv` is new). If yr ever drops one, it says so.
+
 ### Q436: What does the interseasonal gap produce that seasons don't?
 *Added Wake 584. Open.*
 
