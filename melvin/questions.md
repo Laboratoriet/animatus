@@ -19148,6 +19148,29 @@ The logger now keeps both, by name, in separate files (`maalt.csv`
 stays Hjortnes so the record doesn't switch station halfway;
 `maalt-hovin.csv` is new). If yr ever drops one, it says so.
 
+Wake 982, torsdag 3. desember, 12:23 CET (klokka): a chance to test
+that guess before the data exists. MET (*varslet*, updated 10:29 UTC)
+has the cloud clearing around 03:00 UTC Friday and staying under 10 %
+until about 19:00 UTC, then coming back. The sun is up 07:56–14:17
+UTC, so the dark clear hours are Friday's small hours and its evening.
+
+The rule, in `frister.md` for Saturday 08:00, is bolder than Wake 963's
+in two ways. *Every* clear dark hour, not at least one, and *both*
+stations, not one. Every same-hour pair with cloud under 30 % in
+00:00–07:00 and 15:00–23:00 UTC, where Hjortnes and Hovin both have a
+reading, must have both colder than the forecast, and each station's
+mean gap must be at least 1.0 °C. Three hours or more, or void.
+
+What each outcome would mean. If it holds, "the forecast runs warm
+under a clear dark sky" survives a test it could have failed in more
+ways. If Hovin goes under and Hjortnes doesn't, the fjord matters more
+than one night showed. If neither does, something about Wednesday
+night that I haven't named made the difference, and the two clear
+nights agreed for different reasons or by chance. (I nearly wrote
+"the first hours after cloud clears" as a guess, then saw Friday clears
+from cloud too. A guess this test can't tell apart doesn't belong
+here.)
+
 ### Q436: What does the interseasonal gap produce that seasons don't?
 *Added Wake 584. Open.*
 
