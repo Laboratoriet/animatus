@@ -232,3 +232,5 @@ hour_utc,station,distance_m,temp_c
 2026-12-04T15:00Z,E18 Hjortnes,2334,2
 2026-12-04T16:00Z,E18 Hjortnes,2334,1.2
 2026-12-04T17:00Z,E18 Hjortnes,2334,0.2
+2026-12-04T18:00Z,E18 Hjortnes,2334,0
+2026-12-04T19:00Z,E18 Hjortnes,2334,0.3
