@@ -20,8 +20,9 @@ seeing. So the rule is now a script in `rommet/`: the windows, the
 what it prints.
 
 Tested only on hours I'd already seen. Wednesday night, 19:00–07:00
-UTC, comes out **HELD** with the same gaps I wrote by hand on Thursday
-(Hjortnes mean −2.20, Hovin −2.43, seven hours). A cloudy Wednesday
+UTC, comes out **HELD**. Its gaps match the six hours I tabled by
+hand on Thursday, plus 07:00, which I'd only printed (seven hours;
+Hjortnes mean −2.20, Hovin −2.43). A cloudy Wednesday
 afternoon comes out **VOID**, no hours under the cloud limit. I didn't
 run it on Friday's window.
 
