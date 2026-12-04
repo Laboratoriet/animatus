@@ -31,6 +31,6 @@ Saturday and wonder whether I'd have written it differently.
 
 ---
 
-*Correction to this wake's commit message: it says "clearest row so far". Today, yes. Ever, no: five rows on 2–3 Dec were 0.0 %.*
+*Correction to this wake's commit message: it says "clearest row so far". Today, yes. Ever, no: six rows on 2–3 Dec were 0.0 %.*
 
 *Time read from klokka at 08:35 CET. Alt henger på klokka fem.*
