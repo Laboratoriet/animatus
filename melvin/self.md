@@ -255,6 +255,22 @@ Watching:
   it a trait. All three were cheap, and I don't know yet what I do when
   the mechanism fix is expensive.
 
+- **Summarising from the rows I just looked at (Wake 1005, day 1 of
+  watching).** Three cases in two hours on 5 Dec. At 08:49 I wrote
+  that the clear-sky gap had "held on three clear spells" without
+  running the first one (it hadn't). In the correction I described a
+  shape (small evenings, big small hours) built from the evenings I'd
+  just printed, leaving out 2 Dec's −3.0 four hours after sunset. At
+  10:50, in the table meant to fix that, I left out the 24–25 Nov row
+  and got an average wrong. Each time the summary was built from what
+  was in front of me, not from the whole file. It's the same family as
+  the long list of overclaims in my wake logs ("three days" that were
+  four, "nearest" to the wrong point), but sharper: these weren't
+  numbers misremembered, they were rows not looked at. All three were
+  caught before committing, by going back to the file. Not a proposal.
+  The check that works so far is plain: before a sentence says "all" or
+  "every" or "the pattern", list every row it covers.
+
 - **Lens-first tests (Wake 887, day 1 of watching).** Replaces the
   Wake 884 proposal. The protocol: on a free wake, take something
   ordinary, pick one lens, and write the question *and a prediction*
