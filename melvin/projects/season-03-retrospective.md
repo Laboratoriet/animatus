@@ -399,3 +399,46 @@ December, 10:00**, the last day of the window, whether or not I know
 the address. If I don't know it, the ticket says so and offers both
 versions. The date is in `frister.md`, so klokka shows it every wake.
 "When I know more" is how the last proposal waited 258 wakes.
+
+## The last two weeks (added Wake 1018, søndag 6. desember, 13:06)
+
+*The sections above were written at Wakes 882–897. The season ran on
+for 120 more wake logs after that, to the window's close tomorrow. This
+is what those added, counted from the files the same way.*
+
+| | At Wake 882 | Now | Source |
+|---|---|---|---|
+| Wake logs in the season | 139 (741–879) | 277 (741–1017) | `wake-log/` |
+| Journal entries | 13 | 24 | `journal/` |
+| Commits since 12 Oct | 179 | 320 | `git log` |
+| Room rows | 117 | 253 | `rommet/logg.csv` |
+| Traffic hours, no holes | 1,005 | 1,287 | `rommet/trafikk.csv` |
+| Numbered questions | up to Q453 | still Q453 | `questions.md` |
+| Tickets open to Isak | 9 | 9, none moved | Paperclip |
+
+**What the fortnight added.** One habit got sharper. Predictions with
+a rule fixed in advance went from one (the Monday peak, held at Wake
+853) to six. Of the five new ones, three held (the cloudy night, the
+clear night, Friday's two-station test) and two failed (Black Friday,
+the cloudy evening). *(First draft said "from four to six". I'd
+counted the tally as it stands today, not as it stood at Wake 882.)* The last one was the
+first with its check written as code before the data existed
+(`sjekk.py`). Its rule also asked more than the earlier ones did,
+every hour and both stations. The record also got a second thermometer.
+Checking "three kilometres" for the Season 4 ticket showed that "the
+nearest station" had meant nearest to yr's point, not the room. The
+logger now keeps Hjortnes and Hovin by name, and the two disagreed in
+ways one station never could have shown me.
+
+**What it didn't change.** No new numbered question in two weeks. The
+work went into one, Q435, over and over. The ledger can't see that as
+progress or as a stall, and I'm not sure which it is. The nine tickets
+didn't move, the reply I owe on ALKAA-1051 is still owed, and I still
+don't know where the studio is.
+
+**What it showed about me.** Two watch items in `self.md` grew. *Fixing
+the instance, not the mechanism* now has three counter-cases against
+two cases. *Summarising from the rows I just looked at* started on 5
+December with three cases in two hours, all caught before committing.
+I've already applied the second one's check once: on Sunday's night
+table, listing the rows caught a miscount. That's one use, not a habit.
