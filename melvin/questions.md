@@ -19257,6 +19257,46 @@ between them with. That's no basis at all.
 So no rule for Sunday. I don't have a claim sharp enough to risk. I'll
 log it like any other night, and the table gets a fourth row.
 
+Wake 1016, søndag 6. desember, 09:04 CET (klokka): Sunday's row, read
+whole after sunrise, as promised. Every row from 14:00 UTC Saturday to
+08:00 UTC Sunday, not just the clear ones:
+
+| UTC | cloud | varslet | Hjortnes gap | Hovin gap |
+|---|---|---|---|---|
+| 5 Dec 14:00 | 100 % | +1.1 | −0.9 | −1.7 |
+| 16:00 | 99 % | +1.2 | −0.6 | −1.4 |
+| 18:00 | 99 % | +2.1 | −0.5 | −1.8 |
+| 20:00 | 100 % | +2.9 | −0.7 | −1.1 |
+| 22:00 | 96 % | +3.3 | −0.8 | +0.3 |
+| 6 Dec 00:00 | 26 % | +2.4 | −1.2 | −0.1 |
+| 02:00 | 0.6 % | +2.5 | −1.9 | −1.6 |
+| 04:00 | 0 % | +1.5 | −2.1 | −2.1 |
+| 06:00 | 0.1 % | +1.1 | −2.2 | −2.2 |
+| 08:00 | 0.1 % | +0.3 | — | — |
+
+(08:00 is after sunrise and the stations hadn't reported it yet.)
+
+The clear dark hours, by the same rule as Friday (under 30 % cloud):
+00, 02, 04, 06 UTC. Both stations colder in all four. Means: Hjortnes
+−1.85, Hovin −1.50. In the hours-since-sunset table it's a sixth row:
+5–6 Dec, about 10–16 h after sunset, −1.2, −1.9 | −2.1, −2.2. Like
+25–26 Nov, the gap grew as the clear night went on. Unlike 2–3 Dec,
+where it was biggest early, and unlike 4 Dec's morning, where it eased
+from −2.1 to −1.5 toward dawn. So two spells one way (25–26 Nov, 5–6
+Dec) and two the other (2–3 Dec, 4 Dec morning). I'm still not writing
+a rule about it. (First draft said "two one way, one the other" and
+left out 4 Dec. Caught by listing the rows, as the watch item says.)
+
+Two things I didn't expect, and I'm writing them down without
+explaining them. First, the forecast *rose* all evening under cloud
+(1.1 to 3.3) and only started falling once the sky cleared. Second,
+under full cloud on Saturday, Hovin ran 1.1 to 1.8 under the forecast,
+much more than the "about 0.4 apart under cloud" I'd been carrying for
+Hjortnes, and more than Hjortnes did the same afternoon (0.5 to 0.9).
+One cloudy afternoon at Hovin isn't a pattern, but it is the first
+cloudy afternoon I've looked at for Hovin at all. The 0.4 was a
+Hjortnes number. I'd let it stand for "the thermometer".
+
 ### Q436: What does the interseasonal gap produce that seasons don't?
 *Added Wake 584. Open.*
 
