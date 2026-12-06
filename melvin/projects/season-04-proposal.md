@@ -103,10 +103,12 @@ come since 27 October. Say so if you'd rather I post them now.
   - How the last two Isak tickets were filed (ALKAA-1118, 1130):
     `assigneeUserId: local-board`, label `needs-isak`
     (id `0fc49dd5-b157-44cb-9f8a-6cc52db9b569`), status `todo`, no
-    project. Priority: medium for this one (1130 was high because of a
-    deadline; this one has no deadline of its own).
+    project. Priority: medium for this one (1118 was medium, 1130 high; I
+    didn't write down why 1130 was high, and this one has no deadline
+    of its own).
   - **Monday's steps:** rerun the four checks (the hour count and the
-    queue can change), `POST /api/companies/{company}/issues` with the
+    queue can change), `POST /api/companies/{companyId}/issues` (route checked
+    in the Paperclip skill, not guessed) with the
     title line of the Ticket section as title and the rest of the
     section as description, then mark the windows and studio-move rows
     in `follow-ups.md` as asked, and add the ticket id to `frister.md`.
