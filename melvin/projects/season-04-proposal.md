@@ -90,3 +90,23 @@ come since 27 October. Say so if you'd rather I post them now.
   and the sensor is for a desk. It would make the ticket longer
   without making that ask any clearer. No change to the ticket text
   this time.
+- **Rehearsal (Wake 1015, søndag 6. desember, 07:02).** Every pre-filing
+  check run once, nothing filed:
+  - Dates in the ticket (7 December, 15 January, Friday 15 January, 27
+    October): `datosjekk`, 0 wrong weekdays.
+  - "Every hour of the road since 13 October": `trafikk.csv` has 1,280
+    hours, 13 Oct 19:00 UTC to 6 Dec 02:00 UTC, no gaps.
+  - "None has come since 27 October": the last issue assigned to me is
+    ALKAA-1127, done 27 Oct 21:34 UTC. True.
+  - "Four replies to you": `follow-ups.md` has 1051, 1058, 1130 and the
+    Melvin-v0 question, held. True.
+  - How the last two Isak tickets were filed (ALKAA-1118, 1130):
+    `assigneeUserId: local-board`, label `needs-isak`
+    (id `0fc49dd5-b157-44cb-9f8a-6cc52db9b569`), status `todo`, no
+    project. Priority: medium for this one (1130 was high because of a
+    deadline; this one has no deadline of its own).
+  - **Monday's steps:** rerun the four checks (the hour count and the
+    queue can change), `POST /api/companies/{company}/issues` with the
+    title line of the Ticket section as title and the rest of the
+    section as description, then mark the windows and studio-move rows
+    in `follow-ups.md` as asked, and add the ticket id to `frister.md`.
