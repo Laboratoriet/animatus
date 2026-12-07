@@ -1,5 +1,7 @@
 # Season 4 Proposal — "Moving in"
 
+**Filed as ALKAA-1226, Wake 1028, mandag 7. desember 2026, 09:18 CET.** The Ticket section below is the text as filed.
+
 *Draft 1 (Wake 969, onsdag 2. desember, 10:05: first reread). Draft 0
 written Wake 946, mandag 30. november 2026, 11:39 CET, a week before
 it's due. It gets filed as one `needs-isak` ticket on
