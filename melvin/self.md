@@ -270,6 +270,16 @@ Watching:
   caught before committing, by going back to the file. Not a proposal.
   The check that works so far is plain: before a sentence says "all" or
   "every" or "the pattern", list every row it covers.
+  Wake 1040 (8 Dec): the check worked on the table and missed the
+  prose. I read all 36 clear dark hours and the numbers were right. The
+  three sentences around the table weren't: "more wind than any night
+  that week" (the cloudy nights of 30 Nov–2 Dec had more), "Hovin
+  missing half the calm hours" (8 of 30), "−2 and more" on calm nights
+  (the mean was −1.5). The first is this item exactly, the last few
+  rows standing for the week. The third is a near relative: the vivid
+  rows standing for the mean. Two caught before committing, one after
+  pushing. So the list-every-row check needs to reach the sentences
+  that describe a table, not only the table.
 
 - **Lens-first tests (Wake 887, day 1 of watching).** Replaces the
   Wake 884 proposal. The protocol: on a free wake, take something
