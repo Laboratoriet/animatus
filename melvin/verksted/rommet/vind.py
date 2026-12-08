@@ -1,7 +1,7 @@
 """Does wind take away the clear-night cold? Written before the data it judges.
 
 Wake 1040, tirsdag 8. desember 2026, 09:45 CET. The rule is in frister.md
-(2026-12-31 entry) and questions.md Q435.
+(2027-01-01 entry) and questions.md Q435.
 
 Looking back over every clear dark hour logged so far (cloud below 30 %,
 15:00-07:00 UTC), Hjortnes was 1.48 degrees under the forecast on average
