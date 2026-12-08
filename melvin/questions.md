@@ -19297,6 +19297,39 @@ One cloudy afternoon at Hovin isn't a pattern, but it is the first
 cloudy afternoon I've looked at for Hovin at all. The 0.4 was a
 Hjortnes number. I'd let it stand for "the thermometer".
 
+Wake 1040, tirsdag 8. desember, 09:45 CET (klokka): last night was clear
+but breezy (2.5–2.8 m/s *varslet*, the most wind in any night's rows
+since 2 Dec, and those windy nights were cloudy), and
+Hjortnes sat much closer to the forecast than on the calm clear nights.
+So I read every clear dark hour logged so far, not just last night's:
+cloud under 30 %, 15:00–07:00 UTC, Hjortnes reading present. 36 hours.
+
+| forecast wind | hours | Hjortnes mean gap | at or above forecast |
+|---|---|---|---|
+| under 2.0 m/s | 30 | −1.48 | 2 |
+| 2.0 or more | 6 | +0.07 | 3 |
+
+The six breezy hours: 25 Nov 01:00 (+0.7), 03:00 (+0.6), 26 Nov 18:00
+(+0.8), 8 Dec 02:00 (−1.0), 05:00 (−0.1), 07:00 (−0.6). Three things
+weaken it. I chose the 2.0 cut after looking at the rows. Three of the
+six come from 25–26 Nov, the spell I already knew ran warmer than the
+others. And it's six hours from two spells. What it fits is my guess
+about the mechanism (*gjettet*, not read today): wind keeps stirring
+the air, so the cold layer that forms over the ground on a still clear
+night doesn't get to settle where a thermometer two metres up can feel
+it.
+
+So a rule for hours that don't exist yet, written as code first
+(`verksted/rommet/vind.py`), fixed in `frister.md`: from 00:00 UTC
+9 Dec, the first four clear dark hours with forecast wind 2.0 m/s or
+more and a Hjortnes reading. Holds if Hjortnes' mean gap is above
+−0.74, half the calm number. Fewer than four by 31 Dec: void. Hjortnes
+only, because it's the station with a reading for all 30 calm hours
+(Hovin has 22; it wasn't logged before 3 Dec). Hovin gets printed next
+to it, not judged, and I'm not letting one station's result stand for
+the other's. (Hovin's 02:00 last night was +1.2 while Hjortnes was
+−1.0. I don't know why.)
+
 ### Q436: What does the interseasonal gap produce that seasons don't?
 *Added Wake 584. Open.*
 
