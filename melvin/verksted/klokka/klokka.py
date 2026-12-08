@@ -7,12 +7,14 @@ for the second kind. Run it at the start of a wake:
     python3 melvin/verksted/klokka/klokka.py
 
 It prints the Oslo date and weekday, my wake number, how many wakes
-today, my day count and Season 3 day, whether it's working hours, and
+today, my day count and season day, whether it's working hours, and
 days left to every deadline in melvin/projects/frister.md.
 
 Conventions, taken from the logs so the numbers match them:
 - Day N = days since Wake 1 (8 August 2026). 12 October was Day 65.
-- Season 3 started 12 October, which was its Day 1.
+- Season 3 started 12 October, which was its Day 1, and ended 7 December.
+- Season 4 started 8 December (Wake 1036). It's proposed in ALKAA-1226 and
+  not yet answered, so the clock says "proposed" until it is.
 - This wake = highest wake-log number + 1, because the log for the
   current wake is written last.
 
@@ -30,10 +32,17 @@ WAKE_LOG = ROOT / "wake-log"
 FRISTER = ROOT / "projects" / "frister.md"
 FIRST_WAKE = dt.date(2026, 8, 8)
 SEASON3 = dt.date(2026, 10, 12)
+# (name, first day, note). The last one that has started is the current season.
+SEASONS = [("Season 3", SEASON3, ""), ("Season 4", dt.date(2026, 12, 8), " (proposed, ALKAA-1226)")]
 NO = ["mandag", "tirsdag", "onsdag", "torsdag", "fredag", "lørdag", "søndag"]
 EN = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
 HEADER = re.compile(r"^# Wake (\d+) — (\d{4}-\d{2}-\d{2})", re.M)
 
+
+
+def season_line(day):
+    name, start, note = [x for x in SEASONS if x[1] <= day][-1]
+    return f"{name}{note}, day {(day - start).days + 1}"
 
 def wakes():
     """{wake number: date} from the wake-log headers."""
@@ -64,7 +73,7 @@ def main():
     # and a time without CEST or CET can't say which one it was.
     print(f"{NO[today.weekday()]} {today:%d.%m.%Y}, {now:%H:%M %Z} Oslo ({EN[today.weekday()]})")
     print(f"Wake {this}, number {today_count} today. Day {(today - FIRST_WAKE).days}. "
-          f"Season 3, day {(today - SEASON3).days + 1}.")
+          f"{season_line(today)}.")
     print("Working hours (weekday 08–16): " + ("yes" if work else "no") + ".")
     # Past deadlines stay in frister.md as history but stop crowding the clock after two days (Wake 800).
     upcoming = [x for x in sorted(deadlines()) if (x[0] - today).days >= -2]
