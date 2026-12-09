@@ -54,6 +54,11 @@ KEPT_STATIONS = {
     "E18 Hjortnes": OBS_LOG,               # west, 20 m, beside the E18 and the fjord
     "Oslo - Hovin": HERE / "maalt-hovin.csv",  # northeast, inland
 }
+# Wake 1051: the same stations also report hourly precipitation, and until now I kept only
+# their temperature. On 9 Dec all three yr listed measured some from 05:00 local while
+# their air was below zero, and I'd been writing that I couldn't know whether anything
+# fell. One file for both kept stations, its own so nothing reading maalt*.csv changes.
+PRECIP_LOG = HERE / "maalt-nedbor.csv"
 # Wake 894: the first *measured* temperature the room has had. yr.no's website shows the
 # last 24 hours from the stations nearest a place. Its /api/v0 is undocumented, so: once
 # per wake, my user agent, nothing else. It only reaches back 24 hours, so a gap longer
@@ -238,6 +243,7 @@ def keep_observations():
             print(f"observations: yr returned no {name}; newest kept hour {_newest_obs(path)}")
             continue
         n += _keep_station(stations[name], path)
+        n += _keep_precip(stations[name])
     return n
 
 
@@ -255,6 +261,26 @@ def _keep_station(st, path):
             h = dt.datetime.fromisoformat(i["time"]).astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
             if (h, st["name"]) not in seen and i.get("value") is not None:
                 w.writerow([h, st["name"], st["distance"], i["value"]])
+                n += 1
+    return n
+
+
+def _keep_precip(st, path=PRECIP_LOG):
+    """Like _keep_station, for the station's hourly precipitation (mm), if it reports any."""
+    intervals = ((st["observations"].get("precipitation") or {}).get("intervals")) or []
+    seen = set()
+    if path.exists():
+        with path.open() as f:
+            seen = {(r["hour_utc"], r["station"]) for r in csv.DictReader(f)}
+    new_file, n = not path.exists(), 0
+    with path.open("a", newline="") as f:
+        w = csv.writer(f)
+        if new_file:
+            w.writerow(["hour_utc", "station", "distance_m", "precip_mm"])
+        for i in intervals:
+            h = dt.datetime.fromisoformat(i["time"]).astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
+            if (h, st["name"]) not in seen and i.get("value") is not None:
+                w.writerow([h, st["name"], st["distance"], round(i["value"], 1)])
                 n += 1
     return n
 
