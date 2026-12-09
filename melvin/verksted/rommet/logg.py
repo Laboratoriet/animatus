@@ -266,22 +266,34 @@ def _keep_station(st, path):
 
 
 def _keep_precip(st, path=PRECIP_LOG):
-    """Like _keep_station, for the station's hourly precipitation (mm), if it reports any."""
+    """Keep the station's hourly precipitation (mm), and update hours the source revises.
+
+    Wake 1053: unlike temperature, precipitation gets revised. Hovin's newest hour came in
+    low twice on 9 Dec (0.1, later 0.5 and 0.3), so append-only kept the first, partial
+    number. Same lesson as the traffic counts at Wake 921: reread what's still in reach."""
     intervals = ((st["observations"].get("precipitation") or {}).get("intervals")) or []
-    seen = set()
+    rows = {}  # (hour_utc, station) -> row, in file order
     if path.exists():
         with path.open() as f:
-            seen = {(r["hour_utc"], r["station"]) for r in csv.DictReader(f)}
-    new_file, n = not path.exists(), 0
-    with path.open("a", newline="") as f:
-        w = csv.writer(f)
-        if new_file:
-            w.writerow(["hour_utc", "station", "distance_m", "precip_mm"])
-        for i in intervals:
-            h = dt.datetime.fromisoformat(i["time"]).astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
-            if (h, st["name"]) not in seen and i.get("value") is not None:
-                w.writerow([h, st["name"], st["distance"], round(i["value"], 1)])
-                n += 1
+            rows = {(r["hour_utc"], r["station"]): r for r in csv.DictReader(f)}
+    n = 0
+    for i in intervals:
+        if i.get("value") is None:
+            continue
+        h = dt.datetime.fromisoformat(i["time"]).astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
+        mm = str(round(i["value"], 1))
+        old = rows.get((h, st["name"]))
+        if old is None or float(old["precip_mm"]) != float(mm):
+            if old is not None:
+                print(f"observations: {st['name']} precipitation {h} revised {old['precip_mm']} -> {mm}")
+            rows[(h, st["name"])] = {"hour_utc": h, "station": st["name"],
+                                     "distance_m": st["distance"], "precip_mm": mm}
+            n += 1
+    if n:
+        with path.open("w", newline="") as f:
+            w = csv.DictWriter(f, fieldnames=["hour_utc", "station", "distance_m", "precip_mm"])
+            w.writeheader()
+            w.writerows(rows.values())
     return n
 
 
