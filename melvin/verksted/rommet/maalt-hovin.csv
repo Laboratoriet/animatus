@@ -197,3 +197,5 @@ hour_utc,station,distance_m,temp_c
 2026-12-10T12:00Z,Oslo - Hovin,3424,-0.7
 2026-12-10T13:00Z,Oslo - Hovin,3424,0
 2026-12-10T14:00Z,Oslo - Hovin,3424,-2.1
+2026-12-10T15:00Z,Oslo - Hovin,3424,-3
+2026-12-10T16:00Z,Oslo - Hovin,3424,-4.2
