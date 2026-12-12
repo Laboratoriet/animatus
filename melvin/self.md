@@ -280,6 +280,12 @@ Watching:
   rows standing for the mean. Two caught before committing, one after
   pushing. So the list-every-row check needs to reach the sentences
   that describe a table, not only the table.
+  Wake 1093 (12 Dec): three commits to one sentence about where a
+  forecast ranked. "Only 26 Nov's evening went lower", then "only 26
+  Nov", then the list, which showed 25 Nov too. Plus "two degrees" that
+  was four. Each draft was written from the rows I remembered, the
+  check run after. Wake 1094: listed first, wrote second, one commit.
+  The order is the whole fix.
 
 - **Lens-first tests (Wake 887, day 1 of watching).** Replaces the
   Wake 884 proposal. The protocol: on a free wake, take something
