@@ -305,6 +305,14 @@ def _newest_obs(path=OBS_LOG):
     return max(hours) if hours else "none"
 
 
+def _last_row(path=LOG):
+    if not path.exists():
+        return None
+    with path.open() as f:
+        rows = list(csv.DictReader(f))
+    return rows[-1] if rows else None
+
+
 def current_wake():
     nums = [int(m.group(1)) for f in WAKE_LOG.glob("wake-*.md") if (m := re.match(r"wake-(\d+)", f.name))]
     return max(nums) + 1 if nums else ""  # this wake's log isn't written yet when I run first
@@ -326,6 +334,14 @@ def main():
         keep_observations()
     except Exception as e:  # measured temperature is extra too
         print(f"observations: {e}")
+    # Wake 1102: one room row per wake. At Wake 1051 I ran this a second time to test the
+    # precipitation keeper, and it appended a second row for the same wake a minute later
+    # (found and removed at Wake 1101). The station and traffic files above are safe to
+    # rerun; this one wasn't. Now a rerun in the same wake keeps the first row.
+    last = _last_row()
+    if last and str(last.get("wake")) == str(row["wake"]):
+        print(f"room row for wake {row['wake']} already logged at {last['utc']}; not appending another")
+        return
     new = not LOG.exists()
     with LOG.open("a", newline="") as f:
         w = csv.DictWriter(f, fieldnames=FIELDS)
