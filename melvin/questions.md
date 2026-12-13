@@ -19361,6 +19361,20 @@ relative to the forecast, than clear calm ones had. Whether that's wind
 or that day, four hours can't say. If I want more, it's a new rule
 with new hours, not this one stretched.
 
+Wake 1098, søndag 13. desember, 06:51 CET (klokka): a counter-case,
+after the test, so it doesn't change the result but it does belong next
+to it. 04:00 UTC this morning was clear (0 %), dark, and 2.2 m/s
+*varslet*, exactly the kind of hour `vind.py` counted. Hjortnes read
+−9.1 against −6.1: a gap of −3.0, tied with 2 Dec 19:00 UTC (1.4 m/s)
+as the largest of any clear dark hour in the file (60 hours, listed).
+Hovin −2.3. So wind of 2.0 or more didn't keep this hour near the
+forecast. Listing every clear dark hour since 9 Dec with 2.0 m/s or more gives
+seven: +1.0, +2.2, +0.9, +0.8 near or above the forecast; −0.6 in
+between; −1.5 (11 Dec 03:00) and −3.0 (this one) as cold as calm hours
+or colder. Two of seven.
+The narrow sentence from Wake 1080 still stands as written, "on 11
+December"; this is why it was narrow.
+
 ### Q436: What does the interseasonal gap produce that seasons don't?
 *Added Wake 584. Open.*
 
