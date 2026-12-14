@@ -306,3 +306,9 @@ hour_utc,station,distance_m,precip_mm
 2026-12-14T12:00Z,Oslo - Hovin,3424,0
 2026-12-14T13:00Z,Oslo - Hovin,3424,0
 2026-12-14T15:00Z,Oslo - Hovin,3424,0.1
+2026-12-14T16:00Z,E18 Hjortnes,2334,0.5
+2026-12-14T17:00Z,E18 Hjortnes,2334,0.2
+2026-12-14T18:00Z,E18 Hjortnes,2334,0.2
+2026-12-14T14:00Z,Oslo - Hovin,3424,0
+2026-12-14T16:00Z,Oslo - Hovin,3424,0.2
+2026-12-14T17:00Z,Oslo - Hovin,3424,0.1

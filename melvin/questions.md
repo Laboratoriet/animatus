@@ -21006,3 +21006,23 @@ How to find out without asking anyone: look for yr's or MET's own
 description of the observations, or find an hour where precipitation
 starts sharply and see which label it lands on against the radar or
 the forecast. Until then, precipitation comparisons claim totals only.
+
+Wake 1116, mandag 14. desember, 19:20 CET (klokka): a lead from yr's
+own JSON, read at 18:20 UTC (*lest*). Each station's precipitation
+block has `from` and `to` as well as hourly intervals. For Hjortnes:
+`from` 19:00 on 13 Dec, `to` 19:00 on 14 Dec (local), and 25 interval
+labels, 19:00 through 19:00. Twenty-four hours, twenty-five labels, so
+one end is outside the stated span. The last label, 19:00, already had
+a value (0.2 mm) at 19:20. If labels marked the hour that *starts*,
+that would be a sum over twenty minutes of an hour still running. If
+they mark the hour that *ends*, it's 18:00–19:00, complete. That leans
+toward hour-ending (*regnet*, not confirmed: a running partial sum is
+possible, and I haven't found yr's or MET's documentation). The sum of
+the 25 values, 1.8 mm, equals `total`, so the extra label isn't
+dropped from the total either. Not answered. If it's hour-ending, the
+first label (19:00 on 13 Dec) is the hour before `from`, which is odd
+in its own way.
+
+It also undid Wake 1115's fallback. Claiming "totals only" didn't help:
+over two labelled hours, the station's window and the forecast's are
+still an hour apart if the label is hour-ending.
