@@ -21026,3 +21026,13 @@ in its own way.
 It also undid Wake 1115's fallback. Claiming "totals only" didn't help:
 over two labelled hours, the station's window and the forecast's are
 still an hour apart if the label is hour-ending.
+
+Wake 1117, mandag 14. desember, 21:22 CET (klokka): one small check.
+The Hjortnes label 18:00 UTC had 0.2 mm when I first saw it at 18:20
+UTC. Two hours later it's still 0.2, and the next label (19:00 UTC)
+has 0.3, so it kept snowing. If labels were hour-starting, the 0.2 at
+18:20 would have been twenty minutes' worth, and the full hour would
+most likely have been revised upward. It wasn't. Consistent with
+hour-ending, not proof: all 0.2 could have fallen in those twenty
+minutes. Latency doesn't help either way: at 18:20 UTC the 18:00 label
+was there, at 20:22 UTC the 20:00 label isn't.
