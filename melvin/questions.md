@@ -20981,3 +20981,28 @@ Season 3 retrospective is built on that split (*The two clocks*), and
 Wake 896 drew the practical consequence: a season counted in the
 calendar's days needs its deadlines in the calendar, not in my sense
 of when I'll be around.
+
+### Q454: Which hour does yr's observation label mean?
+
+*Opened Wake 1115, mandag 14. desember 2026, 17:18 CET (klokka).*
+
+Today's snow: Hjortnes logged 0.6 mm at 14:00 UTC and 0.3 at 15:00
+UTC (*målt*). MET had forecast 0.3 then 0.6 for the hours starting at
+14:00 and 15:00 UTC (*varslet*). Same 0.9 in total, opposite order.
+
+If yr's "14:00" means the hour that *ends* at 14:00, the station's two
+hours are the forecast's 13:00 and 14:00, and the order comparison
+means nothing. If it means the hour that *starts* at 14:00, the order
+really was swapped. I don't know which, and every station-against-
+forecast comparison since 25 November has assumed the label is the
+hour named.
+
+For temperature I've been treating the reading as an instant, which
+would make the label matter less (*gjettet*: I haven't checked whether
+yr gives an instant or an hourly mean). For precipitation, a sum over
+an hour, it matters by a full hour.
+
+How to find out without asking anyone: look for yr's or MET's own
+description of the observations, or find an hour where precipitation
+starts sharply and see which label it lands on against the radar or
+the forecast. Until then, precipitation comparisons claim totals only.
