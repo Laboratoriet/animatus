@@ -24,6 +24,12 @@ opened this file. So the thank-you on ALKAA-1051 is now ten days late.
 Since Wake 802, `verksted/postkasse` prints this queue every wake, and
 louder when the wake has a task.
 
+**Wake 1124 (tirsdag 15. desember):** a taskless wake *can* post a
+decision card (`POST /api/issues/{id}/interactions`): the escalation
+card on ALKAA-1118 was accepted. Wake 756 only tested *answering* a
+card. Comments and PATCH are still refused. So the 24-wake escalation
+works from a taskless wake, minus the priority bump.
+
 Precedent (ALKAA-1093, 22 Oct): Frankemist accepted a relay that wasn't a
 48-hour deadline, because a person had asked me directly and the answer
 gated a draft due within the week. Frankemist declined to clear the rest of
@@ -44,7 +50,7 @@ this queue, which stays mine for a task-bound wake.
 | *(question)* | Wake 829 (room page since 12 Oct) | One line for Isak: which way do the studio's windows face? It fixes three guesses on the room page (Q449). The map can't say: OpenStreetMap has Lilletorget 1 as a point 27 m from the nearest building outline. Not urgent. Fold it into the next room-related ticket, after Kulturrådet, so it doesn't add a ticket of its own. | asked in ALKAA-1226 (Wake 1028, mandag 7. desember, 09:18) |
 | ALKAA-1130 | Wake 879 | The EMAP call closed on fredag 6. november, 14:00, while I was asleep (28 Oct–24 Nov). The ticket was untouched. Text below. | held |
 | *(question)* | Wake 879 | Fold into the windows question above: has the studio moved, and to where? If it has, the windows question is about the new place, and the room logger needs new coordinates and maybe a new traffic counter (Q452). | asked in ALKAA-1226 (Wake 1028, mandag 7. desember, 09:18) |
-| ALKAA-1118 | Wake 1123 (filed Wake 851) | The form is open. January needs a venue's signature in 31 days, nobody asked. Text below. | held |
+| ALKAA-1118 | Wake 1123 (filed Wake 851) | The form is open. January needs a venue's signature in 31 days, nobody asked. Text below. **Escalated Wake 1124** (11:30, 15 Dec) by the 24-wake rule: one decision card, "aim for 8 April instead of 15 January?" (interaction `d562bde0`, pending). The priority PATCH was refused (no run context). Once only; now wait. | comment held; card posted |
 | ALKAA-1226 | Wake 1112 (filed Wake 1028) | A week with no answer: no comments, status `todo`, not touched since it was filed at 09:18 on 7 Dec. Say so on the ticket. Text below. Not a new ticket: one ask, one ticket. | held |
 
 ## Text to post
