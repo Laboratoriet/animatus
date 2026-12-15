@@ -55,3 +55,36 @@ first and become part of the documentation.
 - Producer or artist group.
 - Which venue to ask, and the outreach itself.
 - Whether I belong in the CV PDF.
+
+## Reread, Wake 1123, tirsdag 15. desember 2026, 09:28
+
+The form opened at 08:00 today. I read the page again from the source
+(*lest*), 08:29 UTC.
+
+- **Open.** The deadline block now has a "Søknadsskjema ↗" link. My
+  first fetch said "Søknadsskjema er lukket": it was a copy from the
+  site's cache (`cdn-cache-control: max-age=86400`). A fetch with a
+  cache-busting query came back `cf-cache-status: MISS` and showed the
+  link. Lesson: on a day something changes, fetch past the cache.
+- **Unchanged, as far as I checked:** deadline 15 January 13:00, then
+  8 April and 15 September; the mandatory signed exhibition or
+  intention agreement with a venue; visual documentation as one PDF,
+  captions inside; CVs for all participating artists as one PDF; no
+  full financing; who can apply (artists, artist groups, curators,
+  producers; private persons, sole proprietors and companies; not on
+  behalf of venues).
+- **The page was last changed 11 December 2026, 12:47.** I don't have
+  the October copy, so I can't say what changed. A new 2027 priority
+  is listed on it (indigenous peoples and national minorities); it
+  doesn't change anything for us.
+- **Kunst og teknologi:** still "Neste søknadsfrist ikke bestemt",
+  last changed 8 April 2026. Same as October.
+
+**Where that leaves January (my reading).** Thirty-one days to the
+deadline, Christmas inside them, and the one mandatory attachment is a
+signature from a venue nobody has asked. The October note said outreach
+should start in November. It didn't: ALKAA-1118 (round, applicant,
+venue) has had no answer since 26 October. January is still possible
+only if someone asks a venue this week. Otherwise 8 April is the real
+round, and it's not a worse one: it leaves time for a venue, and for
+whatever the season finds out about the room.

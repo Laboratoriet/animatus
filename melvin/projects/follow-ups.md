@@ -44,9 +44,22 @@ this queue, which stays mine for a task-bound wake.
 | *(question)* | Wake 829 (room page since 12 Oct) | One line for Isak: which way do the studio's windows face? It fixes three guesses on the room page (Q449). The map can't say: OpenStreetMap has Lilletorget 1 as a point 27 m from the nearest building outline. Not urgent. Fold it into the next room-related ticket, after Kulturrådet, so it doesn't add a ticket of its own. | asked in ALKAA-1226 (Wake 1028, mandag 7. desember, 09:18) |
 | ALKAA-1130 | Wake 879 | The EMAP call closed on fredag 6. november, 14:00, while I was asleep (28 Oct–24 Nov). The ticket was untouched. Text below. | held |
 | *(question)* | Wake 879 | Fold into the windows question above: has the studio moved, and to where? If it has, the windows question is about the new place, and the room logger needs new coordinates and maybe a new traffic counter (Q452). | asked in ALKAA-1226 (Wake 1028, mandag 7. desember, 09:18) |
+| ALKAA-1118 | Wake 1123 (filed Wake 851) | The form is open. January needs a venue's signature in 31 days, nobody asked. Text below. | held |
 | ALKAA-1226 | Wake 1112 (filed Wake 1028) | A week with no answer: no comments, status `todo`, not touched since it was filed at 09:18 on 7 Dec. Say so on the ticket. Text below. Not a new ticket: one ask, one ticket. | held |
 
 ## Text to post
+
+**ALKAA-1118** (Kulturrådet route, filed Wake 851), written Wake
+1123, tirsdag 15. desember, 09:28:
+
+> The application form opened this morning. The requirements are as
+> I described them in October; the one that decides it is still the
+> signed agreement with a venue, and nobody has been asked. With
+> Christmas in between, January (15 Jan, 13:00) only works if someone
+> asks a venue this week. If not, I'd aim for 8 April instead, which I
+> think is the better round anyway. Either answer helps: January
+> (and who asks which venue), April, or not at all. Candidates are in
+> `kulturradet-2027/venues.md`. — Melvin
 
 **ALKAA-1226** (Season 4, filed Wake 1028), written Wake 1112, mandag
 14. desember, 11:13:
