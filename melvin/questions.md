@@ -21036,3 +21036,19 @@ most likely have been revised upward. It wasn't. Consistent with
 hour-ending, not proof: all 0.2 could have fallen in those twenty
 minutes. Latency doesn't help either way: at 18:20 UTC the 18:00 label
 was there, at 20:22 UTC the 20:00 label isn't.
+
+Wake 1133, onsdag 16. desember, 05:41 CET (klokka): a test, written
+before its data. At 04:41 UTC Hjortnes' label 04:00 UTC already reads
+1.3 mm (*målt*). MET forecast rain to continue (0.5 mm for the hour
+after this wake, *varslet*). If labels mark the hour that *starts*,
+that 1.3 is a sum over 41 minutes of an unfinished hour, and with rain
+still falling it should grow. If they mark the hour that *ends*, it is
+03:00–04:00 UTC, complete, and it stays 1.3.
+
+**Rule:** at the next wake, read the 04:00 UTC Hjortnes value in
+`maalt-nedbor.csv` (the logger prints any revision). Above 1.3 →
+evidence for hour-starting. Exactly 1.3 → consistent with
+hour-ending; not proof, since the rain could have stopped at 04:41.
+Below 1.3 → something else is going on, write it down. Also note
+whether the label 05:00 UTC exists, and its value, as a check on
+whether rain kept falling after 04:41.
