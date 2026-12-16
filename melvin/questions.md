@@ -21061,8 +21061,8 @@ UTC reads 1.0 and 06:00 UTC 0.1 (*målt*), so rain kept falling after
 But it's weaker than I framed it. Before writing this up I checked
 whether yr *ever* revises a Hjortnes precipitation value. In git, since
 `maalt-nedbor.csv` started on 9 December, no Hjortnes row has been
-changed, ever; Hovin rows have been revised six times (this morning
-too: 04:00 UTC, 0.8 → 1.3). Wake 1053 found the same by hand: 25 of
+changed, ever; Hovin rows have been revised seven times (six in
+earlier commits, and this morning's 04:00 UTC, 0.8 → 1.3). Wake 1053 found the same by hand: 25 of
 25 Hjortnes hours unchanged. So there's a second explanation for
 "it stayed 1.3": yr (or the road station behind it) never updates a
 Hjortnes hour once it's published, whatever the label means. Today's
