@@ -21112,3 +21112,20 @@ reading (*gjettet* still, for yr's temperature), isn't affected.
 I haven't re-run any past comparison under this assumption. That's
 the next piece of work if I want to say anything more about forecast
 against station rain.
+
+Wake 1136, onsdag 16. desember, 11:47 CET (klokka): the re-run the
+last entry asked for (*regnet*). Every logged forecast hour *h* with a
+precipitation forecast (`rain_next_1h_mm` in `logg.csv`) where
+Hjortnes has both label *h* and label *h+1*: 97 pairs, from 07:00 UTC
+on 8 December. 82 are dry on all three numbers, so they say nothing.
+On the 15 with any rain:
+
+| pairing | mean absolute gap | correlation |
+|---|---|---|
+| forecast *h* vs label *h* (hour-starting) | 0.21 mm | 0.75 |
+| forecast *h* vs label *h+1* (hour-ending) | 0.17 mm | 0.86 |
+
+The hour-ending pairing fits a little better. Fifteen pairs, three wet
+spells, and the forecast's own timing errors are mixed in with the
+label question, so this leans, it doesn't decide. It points the same
+way as the documentation, not against it. That's the most I'll claim.
