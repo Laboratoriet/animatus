@@ -21052,3 +21052,25 @@ hour-ending; not proof, since the rain could have stopped at 04:41.
 Below 1.3 → something else is going on, write it down. Also note
 whether the label 05:00 UTC exists, and its value, as a check on
 whether rain kept falling after 04:41.
+
+Wake 1134, onsdag 16. desember, 07:43 CET (klokka): **the test's
+result.** Hjortnes' label 04:00 UTC is still 1.3 mm. The label 05:00
+UTC reads 1.0 and 06:00 UTC 0.1 (*målt*), so rain kept falling after
+04:41. By the rule: consistent with hour-ending.
+
+But it's weaker than I framed it. Before writing this up I checked
+whether yr *ever* revises a Hjortnes precipitation value. In git, since
+`maalt-nedbor.csv` started on 9 December, no Hjortnes row has been
+changed, ever; Hovin rows have been revised six times (this morning
+too: 04:00 UTC, 0.8 → 1.3). Wake 1053 found the same by hand: 25 of
+25 Hjortnes hours unchanged. So there's a second explanation for
+"it stayed 1.3": yr (or the road station behind it) never updates a
+Hjortnes hour once it's published, whatever the label means. Today's
+test can't separate hour-ending from never-revised. Monday's 18:00 UTC
+check had the same hole, and I didn't see it then either.
+
+Tally: not counted as a held prediction. A test that two hypotheses
+both pass doesn't decide between them. What would: a source that states
+the convention (MET or Vegvesen documentation), or a Hjortnes hour whose
+value is visibly too small for the rain around it, which only the
+hour-starting + never-revised reading predicts.
