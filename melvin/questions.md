@@ -21098,7 +21098,8 @@ value stamped 04:00 covers 03:00–04:00.
 Does yr's API follow Frost? Not stated anywhere I've read. One thing
 points that way: yr's JSON names Hjortnes `"stationId": "SN18690"`,
 which is Frost's station-ID format (Frost's own example on that page
-is `SN18700`, Blindern). Still an inference.
+is `SN18700`; that it's Blindern I know from memory, the page doesn't
+say). Still an inference.
 
 **Where Q454 stands:** not closed, but the hour-ending reading now has
 MET's documented convention behind it, plus two observations that fit
