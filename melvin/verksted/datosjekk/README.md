@@ -51,4 +51,4 @@ first, looser version flagged two of those. Run over every wake log:
 nothing from the new check. The old check still reports two: Wake 1095
 (a sentence break, "26 November. Saturday", a false alarm) and Wake 368
 ("torsdag August 28"; 28 August 2026 was a Friday, a real mistake from
-September, left as written).
+September, already in the table above).
