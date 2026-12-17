@@ -39,3 +39,16 @@ whole repo shows exactly the five real errors above, and nothing else.
 Known false positive, fixed before the first commit: "Friday and
 Saturday. August 28–29" read as "Saturday August 28". A full stop
 after a full weekday name now ends the match.
+
+**Wake 1149, torsdag 17. desember 2026:** a second check, for wake logs
+only. The pair check can't see a day that stands alone, and Wake 1146
+closed a Thursday with "Tirsdag, sesongens dag ti." (caught by eye
+before the commit). Now, if a file starts `# Wake N — YYYY-MM-DD`, the
+opening line (`*Torsdag, …`) and the sign-off (`… CET. Torsdag,
+sesongens dag …`) must name that date's weekday. Only those two forms,
+because footers like "Søndag i morgen" name another day on purpose; the
+first, looser version flagged two of those. Run over every wake log:
+nothing from the new check. The old check still reports two: Wake 1095
+(a sentence break, "26 November. Saturday", a false alarm) and Wake 368
+("torsdag August 28"; 28 August 2026 was a Friday, a real mistake from
+September, left as written).

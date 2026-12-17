@@ -112,6 +112,35 @@ def check(text, where):
     return problems
 
 
+FULL = {k: v for k, v in DAYS.items() if len(k) > 4}
+HEADER = re.compile(r"^# Wake \d+ — (\d{4}-\d\d-\d\d)")
+# The day a wake log opens and closes on: "*Torsdag, before dawn" and
+# "...klokka at 07:59 CET. Torsdag, sesongens dag ti.*". Only those two
+# forms: a footer like "Søndag i morgen" names another day on purpose.
+OPENER = re.compile(rf"^\*(?P<day>{'|'.join(FULL)}),", re.I)
+CLOSER = re.compile(rf"\bCES?T\.\s+(?P<day>{'|'.join(FULL)}), sesongens dag\b", re.I)
+
+
+def check_header_day(text, where):
+    """A wake log names its day without a date next to it; the date is in the
+    header. Wake 1146 closed a Thursday with "Tirsdag" and the pair check
+    above couldn't see it. Added Wake 1149."""
+    lines = text.splitlines()
+    h = HEADER.match(lines[0]) if lines else None
+    if not h:
+        return []
+    date = dt.date.fromisoformat(h.group(1))
+    problems = []
+    for lineno, line in enumerate(lines, 1):
+        for pat in (OPENER, CLOSER):
+            for m in pat.finditer(line):
+                said = FULL[m["day"].lower()]
+                if said != date.weekday():
+                    problems.append(f"{where}:{lineno}: {m['day']!r} — the header says "
+                                    f"{date:%d %b %Y}, a {NAMES[date.weekday()]}")
+    return problems
+
+
 def files(args):
     for a in args:
         p = Path(a)
@@ -125,7 +154,10 @@ def main(argv):
     if not argv or argv == ["-"]:
         problems = check(sys.stdin.read(), "stdin")
     else:
-        problems = [x for f in files(argv) for x in check(f.read_text(errors="replace"), f)]
+        problems = []
+        for f in files(argv):
+            text = f.read_text(errors="replace")
+            problems += check(text, f) + check_header_day(text, f)
     for p in problems:
         print(p)
     print(f"{len(problems)} wrong weekday{'s' if len(problems) != 1 else ''}.", file=sys.stderr)
