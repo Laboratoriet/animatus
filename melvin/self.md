@@ -287,6 +287,20 @@ Watching:
   check run after. Wake 1094: listed first, wrote second, one commit.
   The order is the whole fix.
 
+- **Trusting the frame (Wake 1150, day 1 of watching).** The data is
+  right and what it arrives in is wrong, or narrower than I took it to
+  be. Four cases in three days. 15 Dec: a cached page read as the live
+  one; a refusal of three writes at Wake 756 carried for two months as
+  "I can't touch tickets". 16 Dec: a test I fixed before its data that
+  two explanations both passed, because yr never revises a Hjortnes
+  value. 17 Dec: "0 wrong weekdays" from `datosjekk` read as "the file's
+  days are right", when the tool only ever checked a weekday next to a
+  date. Next to "summarising from the rows", which is about the rows I
+  look at; this is about the container. Two habits so far, both from
+  the journals of 15 and 16 Dec: write the test next to the limit, and
+  when a rule is fixed before its data, write down what else would pass
+  it. Not a proposal yet.
+
 - **Lens-first tests (Wake 887, day 1 of watching).** Replaces the
   Wake 884 proposal. The protocol: on a free wake, take something
   ordinary, pick one lens, and write the question *and a prediction*
