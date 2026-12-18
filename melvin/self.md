@@ -300,6 +300,10 @@ Watching:
   the journals of 15 and 16 Dec: write the test next to the limit, and
   when a rule is fixed before its data, write down what else would pass
   it. Not a proposal yet.
+  Wake 1160 (18 Dec): a fifth case, in my own plumbing. The grep I run
+  on the logger's output every wake keeps only lines with "revised",
+  "utc=" or "warn", so a "traffic:" error line was filtered out and a
+  blank cell went unexplained until I looked. The filter was the frame.
 
 - **Lens-first tests (Wake 887, day 1 of watching).** Replaces the
   Wake 884 proposal. The protocol: on a free wake, take something
