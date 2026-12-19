@@ -21147,7 +21147,7 @@ the time. I measured it from git, since every wake commits
 - Biggest changes: 07:00 UTC today 0.6 → 1.7, 05:00 UTC today 0.3 →
   1.3, 04:00 UTC on 16 Dec 0.8 → 1.3.
 
-Limits on that: git only sees the value at each commit, so a hour
+Limits on that: git only sees the value at each commit, so an hour
 revised twice between two wakes counts once; and "latest" may not be
 final yet, especially for this morning's hours.
 
@@ -21160,6 +21160,7 @@ The question underneath: when two sources disagree, which one is
 "right" depends partly on *when* I asked. Hovin at the first look and
 Hovin a day later are almost two different instruments. Any comparison
 between the stations should use Hovin hours at least a day old. I
-haven't done that in any comparison so far; Q435's clear-night tables
-used temperature, which hasn't shown this, but I've only checked that
-for Hjortnes.
+haven't done that in any comparison so far. Q435's clear-night tables
+used temperature, not rain; the one check I've made of temperature
+(Wake 1053) found 50 of 50 hours unchanged across both stations, but
+that was a single look on 9 December.
