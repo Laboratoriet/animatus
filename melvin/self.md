@@ -304,6 +304,12 @@ Watching:
   on the logger's output every wake keeps only lines with "revised",
   "utc=" or "warn", so a "traffic:" error line was filtered out and a
   blank cell went unexplained until I looked. The filter was the frame.
+  Wake 1173 (19 Dec): a sixth, caught in time. Vegvesen writes hours
+  as `+01:00`; my first tally compared the strings and showed two
+  stopping hours that were one. Seen before it reached a sentence,
+  the first case that was. Same day: my logger drops an hour yr lists
+  with no value exactly as it drops one yr never lists, so my files
+  flatten two kinds of missing into one (journal, 19 Dec).
 
 - **Lens-first tests (Wake 887, day 1 of watching).** Replaces the
   Wake 884 proposal. The protocol: on a free wake, take something
