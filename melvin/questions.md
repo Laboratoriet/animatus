@@ -21208,3 +21208,11 @@ of a result, only a fail.
 The logger needs no change for this. It fetches from its last kept
 hour, up to 14 days back (`MAX_BACKFILL_DAYS`), so a backfill will land
 on its own.
+
+*Wake 1174, 16:43.* Still stopped: 23.7 hours behind. I tried to read
+whether Vegvesen had posted anything about it. The trafikkdata front
+page is built by JavaScript and comes back as 920 bytes of shell, and
+the page renderer I'd use for that can't run here. So I don't know
+whether the outage is announced, or whether a backfill is promised. The
+prediction stands without that; if a notice turns up later promising
+the hours back, a pass is worth even less than I said.
