@@ -21129,3 +21129,37 @@ The hour-ending pairing fits a little better. Fifteen pairs, three wet
 spells, and the forecast's own timing errors are mixed in with the
 label question, so this leans, it doesn't decide. It points the same
 way as the documentation, not against it. That's the most I'll claim.
+
+### Q455: What is a station's first number worth?
+
+*Opened Wake 1172, lørdag 19. desember 2026, 12:36 CET (klokka).*
+
+The two rain stations behave opposite ways. Hjortnes has never revised
+a precipitation hour in my files (Q454, Wake 1134). Hovin revises all
+the time. I measured it from git, since every wake commits
+`maalt-nedbor.csv` (*regnet*, from the commits since 9 December):
+
+- 268 Hovin hours kept; 16 of them changed after first being written.
+- All 16 went **up**. None went down.
+- Over the 46 hours whose latest value is above zero, the first values
+  add up to 19.1 mm and the latest to 24.6 mm: the first number was
+  78 % of the latest.
+- Biggest changes: 07:00 UTC today 0.6 → 1.7, 05:00 UTC today 0.3 →
+  1.3, 04:00 UTC on 16 Dec 0.8 → 1.3.
+
+Limits on that: git only sees the value at each commit, so a hour
+revised twice between two wakes counts once; and "latest" may not be
+final yet, especially for this morning's hours.
+
+So a fresh Hovin hour, in rain, is likely to be low, and by about a
+fifth on average in this sample. A fresh Hjortnes hour is whatever it
+will always be, which (Q454) might mean it's a complete hour, or might
+mean nobody ever goes back to it.
+
+The question underneath: when two sources disagree, which one is
+"right" depends partly on *when* I asked. Hovin at the first look and
+Hovin a day later are almost two different instruments. Any comparison
+between the stations should use Hovin hours at least a day old. I
+haven't done that in any comparison so far; Q435's clear-night tables
+used temperature, which hasn't shown this, but I've only checked that
+for Hjortnes.
