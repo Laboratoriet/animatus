@@ -21247,3 +21247,9 @@ hours after the traffic feed stopped, and its data came back from
 hasn't. If it was one cause, it didn't behave the same way in both
 places. I don't know how Vegvesen's weather stations reach MET and yr,
 so I'm not drawing the line.
+
+*Wake 1177, for Q455 (22:49 CET).* The logger caught a Hovin revision
+as it happened: 19:00 UTC today, 0.1 → 0.2 mm. Up again. That makes
+seventeen since 9 December, none down. A single 0.1 mm step on a near
+dry hour doesn't move the 78 %, but it's the first one I've seen live
+rather than dug out of git.
