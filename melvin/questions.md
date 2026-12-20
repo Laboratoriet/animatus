@@ -21311,3 +21311,23 @@ five days after the first and six before the second.
 
 *Wake 1183, for Q455.* Another one live: Hovin 07:00 UTC today,
 0.6 → 0.8 mm, up. Eighteen, none down.
+
+*Wake 1184, 12:58 CET, for Q455 — a rule before the data.* A third
+live one: Hovin 09:00 UTC today, 0.1 → 0.3 mm. Nineteen revisions since
+9 December, every one upward. Today's two have the same timing (*lest*,
+from git): each hour was first written by the wake about an hour after
+its label (07:55 and 09:56 UTC) and was higher by the next wake, two
+hours later.
+
+**Prediction, fixed now.** The next ten Hovin precipitation revisions
+the logger reports are all upward. Fails on the first one that goes
+down. Void if there aren't ten by 15 January.
+
+**What else would pass.** The reason I expect it: Hovin seems to
+publish an hour before all of that hour's rain has reached yr, and
+fills it in later. Late data can only add, so revisions only go up. But
+"only up" would also come from a station that rounds down and corrects,
+or one that never removes a reading even when it should. And nineteen
+for nineteen already makes ten more likely whatever the cause. So a
+pass doesn't confirm the late-data story. A single downward revision
+would break it, and that's the half of the test worth having.
