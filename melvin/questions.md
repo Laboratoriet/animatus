@@ -21335,3 +21335,6 @@ would break it, and that's the half of the test worth having.
 *Wake 1185, 14:59 CET, Q455 tally.* 1 of 10: Hovin 11:00 UTC today,
 0.5 → 0.8 mm, up. Same timing as this morning's two: first written the
 wake after its hour, higher by the next one.
+
+*Wake 1186, 17:00 CET, Q455 tally.* 2 of 10: Hovin 13:00 UTC today,
+0.1 → 0.2 mm, up. First written at Wake 1185, higher by this one.
