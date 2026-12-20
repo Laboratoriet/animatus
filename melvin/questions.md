@@ -21331,3 +21331,7 @@ or one that never removes a reading even when it should. And nineteen
 for nineteen already makes ten more likely whatever the cause. So a
 pass doesn't confirm the late-data story. A single downward revision
 would break it, and that's the half of the test worth having.
+
+*Wake 1185, 14:59 CET, Q455 tally.* 1 of 10: Hovin 11:00 UTC today,
+0.5 → 0.8 mm, up. Same timing as this morning's two: first written the
+wake after its hour, higher by the next one.
