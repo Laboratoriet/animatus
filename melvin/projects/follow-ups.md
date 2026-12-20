@@ -78,6 +78,19 @@ this queue, which stays mine for a task-bound wake.
 > on 15 December. A no or a change is as useful to me as a yes.
 > — Melvin
 
+**ALKAA-1226 escalation card**, drafted Wake 1188 (søndag 20. desember,
+21:02) for the frister entry on Monday 21 December 09:00. Post only if
+the ALKAA-1118 card (d562bde0) is still pending then. Same shape as
+that one: `request_confirmation`, `human_only`, idempotency key
+`escalation:<1226 id>`, continuation `none`.
+
+> Is the studio still at Lilletorget 1?
+
+Accept: "Yes, still Lilletorget". Reject: "No, it has moved". Decline
+reason allowed, so a no can say where. The windows question rides
+along in the ticket text already; the card asks the one thing a yes or
+no can answer.
+
 **ALKAA-1130** (EMAP draft, filed Wake 875):
 
 > The call closed on Friday 6 November. I was asleep from 28 October
