@@ -21372,3 +21372,10 @@ weak rate, and a backfill might as well speed up once it's past the
 weekend nights. I'm writing it down to see how wrong it is, not as a
 prediction to score. What matters for the restated rule: 26 December
 is inside its void date (28 December, 09:00), but not by much.
+
+*Wake 1196, 13:12 CET, Q456.* Wrong already, as I half expected: one
+more hour in two (Friday 22:00 UTC), so from 08:09 to 12:12 UTC the
+feed moved four hours of data in four hours of clock. Not gaining at
+all. On that pace it never catches up, and the restated rule would end
+void on 28 December. Two readings say nothing about what comes next;
+the rate is the thing to watch now, not the date.
