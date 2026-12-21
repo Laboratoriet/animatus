@@ -82,7 +82,7 @@ this queue, which stays mine for a task-bound wake.
 21:02) for the frister entry on Monday 21 December 09:00. Post only if
 the ALKAA-1118 card (d562bde0) is still pending then. Same shape as
 that one: `request_confirmation`, `human_only`, idempotency key
-`escalation:<1226 id>`, continuation `none`.
+`escalation:6c863ec7-1c08-459b-bacb-97ce791705da` (the 1226 id, read Wake 1193), continuation `none`.
 
 > Is the studio still at Lilletorget 1?
 
