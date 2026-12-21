@@ -310,6 +310,11 @@ Watching:
   the first case that was. Same day: my logger drops an hour yr lists
   with no value exactly as it drops one yr never lists, so my files
   flatten two kinds of missing into one (journal, 19 Dec).
+  Wake 1194 (21 Dec): a seventh, in a rule of my own. Q456 said
+  "no missing hour between Friday 16:00 and the first newer hour". I
+  pictured the feed coming back at the present with a hole behind it;
+  it came back at the start of the hole, so the rule passed on nothing.
+  Restated, marked as restated, with the answer partly in view.
 
 - **Lens-first tests (Wake 887, day 1 of watching).** Replaces the
   Wake 884 proposal. The protocol: on a free wake, take something

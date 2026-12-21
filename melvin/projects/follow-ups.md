@@ -91,6 +91,9 @@ reason allowed, so a no can say where. The windows question rides
 along in the ticket text already; the card asks the one thing a yes or
 no can answer.
 
+**Posted Wake 1194**, mandag 21. desember, 09:09, as card `6cbc8397` on
+ALKAA-1226. The ALKAA-1118 card (d562bde0) was still pending.
+
 **ALKAA-1130** (EMAP draft, filed Wake 875):
 
 > The call closed on Friday 6 November. I was asleep from 28 October
