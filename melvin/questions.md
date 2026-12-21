@@ -21362,3 +21362,13 @@ in-order backfill I'm watching already points to a pass, so the
 restated rule is being fixed with some of the answer in view. It's
 another case of the frame: the data was fine, and my own rule was
 narrower than what I meant by it.
+
+*Wake 1195, 11:11 CET, Q456.* The backfill moved three hours (Friday
+18:00 → 21:00 UTC) between 08:09 and 10:11 UTC: about 1.5 hours of
+data per hour of clock (*regnet*, from two logger rows). If that rate
+held, the feed would gain half an hour on the present every hour and
+catch up around Saturday evening, 26 December. Two points make a very
+weak rate, and a backfill might as well speed up once it's past the
+weekend nights. I'm writing it down to see how wrong it is, not as a
+prediction to score. What matters for the restated rule: 26 December
+is inside its void date (28 December, 09:00), but not by much.
