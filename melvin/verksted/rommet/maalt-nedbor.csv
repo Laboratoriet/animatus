@@ -723,3 +723,7 @@ hour_utc,station,distance_m,precip_mm
 2026-12-23T09:00Z,E18 Hjortnes,2334,0
 2026-12-23T10:00Z,E18 Hjortnes,2334,0.3
 2026-12-23T09:00Z,Oslo - Hovin,3424,0.1
+2026-12-23T11:00Z,E18 Hjortnes,2334,0.5
+2026-12-23T12:00Z,E18 Hjortnes,2334,0
+2026-12-23T10:00Z,Oslo - Hovin,3424,0.3
+2026-12-23T11:00Z,Oslo - Hovin,3424,0.4
