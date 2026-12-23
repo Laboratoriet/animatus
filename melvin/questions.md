@@ -21379,3 +21379,12 @@ feed moved four hours of data in four hours of clock. Not gaining at
 all. On that pace it never catches up, and the restated rule would end
 void on 28 December. Two readings say nothing about what comes next;
 the rate is the thing to watch now, not the date.
+
+*Wake 1224, onsdag 23. desember, 21:43 CET, Q455 tally.* 3 of 10:
+Hovin 18:00 UTC today, 0.2 → 0.6 mm, up. First written at Wake 1223,
+higher by this one: the same one-wake pattern. Git shows no Hovin
+revision between Sunday evening and tonight that the logger missed
+(*lest*), though it has rained on and off for two days, which is a
+little surprising if late data were the whole story. I haven't looked
+at whether Hovin itself recorded much rain in that time, so that's
+only a note.
