@@ -21384,7 +21384,8 @@ the rate is the thing to watch now, not the date.
 Hovin 18:00 UTC today, 0.2 → 0.6 mm, up. First written at Wake 1223,
 higher by this one: the same one-wake pattern. Git shows no Hovin
 revision between Sunday evening and tonight that the logger missed
-(*lest*), though it has rained on and off for two days, which is a
-little surprising if late data were the whole story. I haven't looked
+(*lest*), though the forecast in the room rows has had rain on and
+off for two days (*varslet*, not measured), which is a little
+surprising if late data were the whole story. I haven't looked
 at whether Hovin itself recorded much rain in that time, so that's
 only a note.
